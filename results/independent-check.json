@@ -1,0 +1,19 @@
+{
+  "summary": {
+    "cells": 675,
+    "product_max_violations": 0,
+    "dependence_max_violations": 31,
+    "product_average_violations": 0,
+    "dependence_average_violations": 41,
+    "dependence_changes_max_risk": 92
+  },
+  "exact_triangle_area_checks": 5400,
+  "interior_coupling_checks": 14850,
+  "corruptions_rejected": [
+    "invalid_marginals",
+    "altered_risk",
+    "missing_cell"
+  ],
+  "study_sha256": "d9b0bba4072433f486ecc4255e4a3331f8dd7b1bb9dd4e1795dad2d3a932f5df",
+  "scope": "Independent same-author checker, not external review"
+}
